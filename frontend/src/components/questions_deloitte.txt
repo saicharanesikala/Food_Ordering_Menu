@@ -1,0 +1,44 @@
+"“Is It Better to Be Perfect and Late or Good and On Time?" or "Would you be willing to miss a deadline if meeting the deadline meant compromising on the quality of the finished project?" something along those lines.
+
+I said that it would depend and that I would ask the boss and learn what the cultural norm is at Deloitte in that situation. I said if its only a little bit late then I would. I've since learned, in case you didn't know, the correct answer is to be good enough and on time. That's at least what my research tells me. Others say some company cultures may allow the "it depends" answer but clearly not Deloitte
+
+
+
+You work for an IT specialist for a large electronics retailer. You have been made aware of some glitches within the stock check system that manages and automatically requests deliveries to each store. Management is concerned, as this issue has never occurred before and may result in over-stocking or no stocking at all for approximately 74 stores. You do not have much clarity on the cause of this problem. What do you do?
+
+Statements: (Choose the best answer for each.)
+
+A- Identify the error logs and explore the information within. Consider the timings of the problems and when they were reported, the location of the stores, and whether these particular stores have specific exclusive products in their stock. Share this information with your team to get a quick resolution.
+
+Option:
+Best / Worst
+
+B- Contact the providers of the system and ask them to give guidance on what to do next.
+
+Option:
+Best / Worst
+
+C- Ring up each store that is effected and ask them for a detailed log of what they experienced, such that any consistent pattern may emerge.
+
+Option:
+Best / Worst
+
+D- Notify all stores via the central notification system that you plan to reboot the stock checking system, as this has previously worked with many machines that run similar software.
+
+Option:
+Best / Worst
+
+Tell me about a time you worked on a team project. What was your role, and how did you contribute?
+How do you ensure you’re learning new technologies or skills quickly?
+Describe a situation where you had to explain a technical concept to someone non-technical.
+A client reports that a feature in an application isn’t working as expected. How would you handle it?
+my personal aspirations
+
+I was asked to suggest improvements for an autonomous parking system.
+What would you do if you get stuck on some problem?
+
+
+
+
+
+
